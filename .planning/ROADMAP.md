@@ -15,7 +15,7 @@ Phases 3 and 4 can run in parallel (content authoring vs. code infrastructure).
 Phase 5 depends on both 3 and 4.
 Phases 7 and 8 can run in parallel (both depend on Phase 6).
 
-- [ ] **Phase 1: Vercel Migration** - Move deployment from GitHub Pages to Vercel, fix Vite base path, update CI/CD
+- [x] **Phase 1: Vercel Migration** - Move deployment from GitHub Pages to Vercel, fix Vite base path, update CI/CD (completed 2026-03-05)
 - [ ] **Phase 2: Portfolio Content** - Replace all placeholder content with real photo, bio, education, experience, projects, and resume PDF
 - [ ] **Phase 3: Knowledge Base Authoring** - Write rich markdown files in `/knowledge/` that give the AI bot depth of context
 - [ ] **Phase 4: AI Abstraction Layer** - Build provider-agnostic client wrappers for embedding, vector store, and LLM
@@ -136,7 +136,7 @@ Phases 7 and 8 can run in parallel (both require Phase 6).
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Vercel Migration | 1/2 | In Progress|  |
+| 1. Vercel Migration | 2/2 | Complete   | 2026-03-05 |
 | 2. Portfolio Content | 0/TBD | Not started | - |
 | 3. Knowledge Base Authoring | 0/TBD | Not started | - |
 | 4. AI Abstraction Layer | 0/TBD | Not started | - |
