@@ -50,7 +50,7 @@ Make every portfolio section real, current and consistent with Deepak's resume: 
 - **D-16:** Public copy may use only claims that appear on the resume, plus the deep-dive details in D-17 to D-23 and the existing Event Survey card. The work-context notes are background: they contain internal details and an unresolved "Still to confirm" list.
 
 - **D-24:** The resume is right about DBS Tech India (Data Engineer, Jul 2021 - Jul 2022). Rewrite that entry from the resume, and remove full stack claims from Home, About, Education and Skills.
-- **D-25:** Publish only a resume PDF without the phone number. Keep download links hidden until that file exists.
+- **D-25:** Publish the resume PDF as it is, including the phone number (changed by the user on 2026-12-22). The phone number stays off the site's own pages.
 
 ### Claude's Discretion
 Defaults chosen by Claude; the user has not confirmed them:
@@ -66,7 +66,7 @@ Defaults chosen by Claude; the user has not confirmed them:
 
 - `.planning/ROADMAP.md` (Phase 2) - goal and success criteria
 - `.planning/REQUIREMENTS.md` - CONT-01 to CONT-06 and RESM-01; CONT-05 is relaxed by D-03
-- `Deepak_Sai_Madishetty_Resume.pdf` - source of truth for public claims. Local and untracked; contains the phone number, so do not commit or publish as is
+- `Deepak_Sai_Madishetty_Resume.pdf` - source of truth for public claims. Local and untracked; published as `src/assets/resume.pdf` (see D-25)
 - `Cardone_Ventures_Work_Context.md` - background only. Local and untracked; do not commit or publish
 
 </canonical_refs>

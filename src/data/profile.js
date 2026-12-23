@@ -8,7 +8,7 @@ export const CURRENT_TITLE =
   new Date() >= new Date(2027, 0, 1) ? 'Senior Data Analyst' : 'Data Analyst'
 
 // Resume links appear only when src/assets/resume.pdf exists at build time.
-// Use a copy without a phone number: this file is public.
+// The file is public, including the phone number on it.
 const resumeFiles = import.meta.glob('../assets/resume.pdf', {
   eager: true,
   query: '?url',
