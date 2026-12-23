@@ -66,7 +66,7 @@ Defaults chosen by Claude; the user has not confirmed them:
 
 - `.planning/ROADMAP.md` (Phase 2) - goal and success criteria
 - `.planning/REQUIREMENTS.md` - CONT-01 to CONT-06 and RESM-01; CONT-05 is relaxed by D-03
-- `Deepak_Sai_Madishetty_Resume.pdf` - source of truth for public claims. Local and untracked; published as `src/assets/resume.pdf` (see D-25)
+- `Deepak_Sai_Madishetty_Resume.pdf` - source of truth for public claims. Local and untracked; published as `public/Deepak_Madishetty_Resume.pdf` (see D-25)
 - `Cardone_Ventures_Work_Context.md` - background only. Local and untracked; do not commit or publish
 
 </canonical_refs>

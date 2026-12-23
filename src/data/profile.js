@@ -7,12 +7,7 @@ export const LOCATION = 'Tempe, AZ'
 export const CURRENT_TITLE =
   new Date() >= new Date(2027, 0, 1) ? 'Senior Data Analyst' : 'Data Analyst'
 
-// Resume links appear only when src/assets/resume.pdf exists at build time.
+// Served from public/ so downloads keep this exact file name.
 // The file is public, including the phone number on it.
-const resumeFiles = import.meta.glob('../assets/resume.pdf', {
-  eager: true,
-  query: '?url',
-  import: 'default',
-})
-export const RESUME_URL = Object.values(resumeFiles)[0] ?? null
-export const RESUME_FILENAME = 'Deepak_Sai_Madishetty_Resume.pdf'
+export const RESUME_FILENAME = 'Deepak_Madishetty_Resume.pdf'
+export const RESUME_URL = `/${RESUME_FILENAME}`
