@@ -62,3 +62,14 @@
 ## Resume and experience detail
 
 The user declined the multiple-choice questions and asked for the resume and Cardone Ventures notes to be used instead. Content decisions come from those files. Layout defaults are listed under Claude's Discretion in CONTEXT.md.
+
+## deep-dive and DBS follow-up
+
+- deep-dive placement (own page + lead project / large card / own page + home headline): **large card on Projects**
+- Public detail (architecture / resume-level / everything in notes): **architecture, no internals**
+- Role (alone / led / shared): **built it alone**
+- DBS Tech India (both / resume / site): **the resume is right**
+- Why it was built (free text): solo analyst with too many requests and roles; wanted to build with AI and change analysts' daily work
+- Hardest part (free text): learning, meaning weighting successful paths without storing duplicate copies; safety was easier thanks to hooks and tool-level access limits
+- Card content (results / diagram / example / safeguards): **results and diagram**
+- Public resume (without number / as is): **copy without the number**

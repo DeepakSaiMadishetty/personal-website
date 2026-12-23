@@ -1,7 +1,7 @@
 # Phase 2: Portfolio Content - Context
 
 **Gathered:** 2026-12-22
-**Status:** Ready for planning, except the DBS Tech India content (see Open Question)
+**Status:** Ready for planning
 
 <domain>
 ## Phase Boundary
@@ -14,10 +14,19 @@ Make every portfolio section real, current and consistent with Deepak's resume: 
 ## Implementation Decisions
 
 ### Projects
-- **D-01:** Show 5 projects: Azure Data Lakehouse, Event Survey Automation, Access Management Platform, notion-productivity-template, and this website with its AI assistant.
-- **D-02:** Remove the Personalized Healthcare Intervention project.
+- **D-01:** Show 5 projects: deep-dive (large featured card), Azure Data Lakehouse, notion-productivity-template, this website with its AI assistant, and Event Survey Automation.
+- **D-02:** Remove the Personalized Healthcare Intervention and Access Management Platform projects.
 - **D-03:** Employer projects show a small "Professional work, code is private" note instead of a GitHub link. This relaxes CONT-05 for those cards.
-- **D-04:** Order: Azure Lakehouse first, then projects with public code, then the rest.
+- **D-04:** Order: deep-dive, Azure Lakehouse, projects with public code, then Event Survey Automation.
+
+### deep-dive featured card
+- **D-17:** A large card at the top of Projects, with no separate page. It shows results and a "how it works" diagram.
+- **D-18:** Public detail stops at the architecture: semantic, memory, query engine and execution layers, plus safeguards and results. No internal system names, data or screenshots.
+- **D-19:** Deepak built it alone. Say so directly.
+- **D-20:** Results: a typical ad hoc analysis went from about 2 hours to 3 minutes, 4-5 analysts use it daily, and it cleared about 600 duplicate records (an estimated 50 hours of manual work).
+- **D-21:** Origin story: as the solo data analyst in a fast-paced company, he was also covering data engineering and product management, and requests outgrew his time. He wanted to build with AI rather than only use it, automate writing and optimizing SQL, and change how analysts work day to day.
+- **D-22:** Hardest part: making it learn. It weights successful paths, and refines them so that copies of the same path don't pile up and overload its memory with duplicates.
+- **D-23:** Safety: hooks block irreversible actions, a human approves high-risk ones, and each person's access is also restricted at the tool level. The card doesn't need a separate safeguards section.
 
 ### Contact
 - **D-05:** Remove the phone number from the whole site (Contact page and Footer).
@@ -35,16 +44,15 @@ Make every portfolio section real, current and consistent with Deepak's resume: 
 - **D-13:** Title is Data Analyst through December 2026 and Senior Data Analyst from January 2027. Do not show the senior title as current before then.
 - **D-14:** Add the B.Tech. in Computer Science, VNR VJIET, Hyderabad (GPA 3.90, June 2021). The site lists only the M.S.
 - **D-15:** Align Skills with the resume, and change the Contact page location to Tempe, AZ.
-- **D-16:** Public copy may use only claims that appear on the resume. The work-context notes are background: they contain internal details and an unresolved "Still to confirm" list.
+- **D-16:** Public copy may use only claims that appear on the resume, plus the deep-dive details in D-17 to D-23 and the existing Event Survey card. The work-context notes are background: they contain internal details and an unresolved "Still to confirm" list.
+
+- **D-24:** The resume is right about DBS Tech India (Data Engineer, Jul 2021 - Jul 2022). Rewrite that entry from the resume, and remove full stack claims from Home, About, Education and Skills.
+- **D-25:** Publish only a resume PDF without the phone number. Keep download links hidden until that file exists.
 
 ### Claude's Discretion
 Defaults chosen by Claude; the user has not confirmed them:
 - Show 4 lead Cardone results (pipelines, single source of truth in MDM, exception reduction, deep-dive), with the rest behind "Show more".
 - Add a second resume download link at the top of Experience.
-- Hide resume links until a PDF without the phone number exists, to stay consistent with D-05.
-
-### Open Question
-- **DBS Tech India:** the site and resume disagree on both role and work. The site describes a full stack application development role (Java, Spring Boot, Angular). The resume says Data Engineer (Hadoop, Spark, SSIS). Do not rewrite this entry, or the full stack claims on About, until the user says which is accurate. The answer also decides whether the Access Management card stays.
 
 </decisions>
 
@@ -89,7 +97,6 @@ Defaults chosen by Claude; the user has not confirmed them:
 
 - Working contact form backend with spam protection: the user wants it in v1 as its own phase right after Phase 2. The roadmap has not been updated yet.
 - Simpler assistant that puts the knowledge in the prompt instead of a vector database: suggested by Claude, not decided.
-- A project card for deep-dive, which is on the resume: suggested by Claude, not decided.
 
 </deferred>
 
