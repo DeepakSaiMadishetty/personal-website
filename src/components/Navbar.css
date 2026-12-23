@@ -2,7 +2,6 @@
   position: fixed;
   top: 16px;
   left: 50%;
-  transform: translateX(-50%);
   z-index: 1000;
 }
 
@@ -64,11 +63,8 @@
   }
 
   .navbar-inner {
-    overflow-x: auto;
-    scrollbar-width: none;
-  }
-
-  .navbar-inner::-webkit-scrollbar {
-    display: none;
+    flex-wrap: wrap;
+    justify-content: center;
+    border-radius: var(--radius-md);
   }
 }

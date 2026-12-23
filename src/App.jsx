@@ -1,4 +1,6 @@
-import { Routes, Route } from 'react-router-dom'
+import { useEffect } from 'react'
+import { MotionConfig } from 'framer-motion'
+import { Routes, Route, useLocation } from 'react-router-dom'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import Home from './pages/Home'
@@ -10,8 +12,14 @@ import Skills from './pages/Skills'
 import Contact from './pages/Contact'
 
 function App() {
+  const { pathname } = useLocation()
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'instant' })
+  }, [pathname])
+
   return (
-    <>
+    <MotionConfig reducedMotion="user">
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />
@@ -23,7 +31,7 @@ function App() {
         <Route path="/contact" element={<Contact />} />
       </Routes>
       <Footer />
-    </>
+    </MotionConfig>
   )
 }
 

@@ -1,9 +1,10 @@
 import { motion } from 'framer-motion'
-import { Link } from 'react-router-dom'
-import { FaArrowRight, FaLinkedin } from 'react-icons/fa'
-import CursorIcon from '../components/CursorIcon'
+import { FaArrowRight, FaGithub, FaLinkedin } from 'react-icons/fa'
 import FloatingButton from '../components/FloatingButton'
+import ResumeButton from '../components/ResumeButton'
 import Card from '../components/Card'
+import { GITHUB_URL, LINKEDIN_URL } from '../data/profile'
+import photo from '../assets/deepak.jpg'
 import './Home.css'
 
 function Home() {
@@ -35,8 +36,8 @@ function Home() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.3 }}
           >
-            Data Analyst & Full Stack Developer crafting data-driven solutions
-            with expertise in cloud architecture, ETL pipelines, and interactive dashboards.
+            I build the data pipelines, lakehouses and AI tools that turn scattered company
+            data into answers people can trust.
           </motion.p>
           <motion.div
             className="home-buttons"
@@ -44,18 +45,19 @@ function Home() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.45 }}
           >
-            <FloatingButton>
-              <Link to="/contact" style={{ color: 'inherit', display: 'flex', alignItems: 'center', gap: 8 }}>
-                Get in Touch <FaArrowRight />
-              </Link>
+            <FloatingButton to="/contact">
+              Get in Touch <FaArrowRight />
             </FloatingButton>
-            <FloatingButton
-              href="https://www.linkedin.com/in/deepaksaimadishetty"
-              className="floating-btn--secondary"
-            >
-              <FaLinkedin /> LinkedIn
-            </FloatingButton>
+            <ResumeButton />
           </motion.div>
+          <div className="home-social">
+            <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <FaGithub />
+            </a>
+            <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <FaLinkedin />
+            </a>
+          </div>
         </div>
 
         <motion.div
@@ -64,22 +66,22 @@ function Home() {
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.7, delay: 0.2 }}
         >
-          <CursorIcon />
+          <img className="home-photo" src={photo} width="800" height="1000" alt="Deepak Sai Madishetty" />
         </motion.div>
       </div>
 
       <div className="home-highlights">
         <Card delay={0.1}>
-          <div className="highlight-number">2+</div>
-          <div className="highlight-label">Years Experience</div>
+          <div className="highlight-number">3+</div>
+          <div className="highlight-label">Years in data engineering and analytics</div>
         </Card>
         <Card delay={0.2}>
-          <div className="highlight-number">M.S.</div>
-          <div className="highlight-label">Computer Science, ASU</div>
+          <div className="highlight-number">50+</div>
+          <div className="highlight-label">Production pipelines owned</div>
         </Card>
         <Card delay={0.3}>
-          <div className="highlight-number">15+</div>
-          <div className="highlight-label">Technologies Mastered</div>
+          <div className="highlight-number">M.S.</div>
+          <div className="highlight-label">Computer Science, Arizona State University</div>
         </Card>
       </div>
     </div>

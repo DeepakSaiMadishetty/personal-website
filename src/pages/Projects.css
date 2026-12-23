@@ -4,9 +4,10 @@
   gap: 28px;
 }
 
-.project-card {
+.project-card .card-content {
   display: flex;
   flex-direction: column;
+  height: 100%;
 }
 
 .project-type {
@@ -79,6 +80,29 @@
   background: var(--bg-section-alt);
   color: var(--primary-dark);
   border: 1px solid rgba(255, 107, 53, 0.15);
+}
+
+.project-link,
+.project-private {
+  margin-top: 16px;
+  font-size: 0.88rem;
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 8px;
+  font-weight: 600;
+  color: var(--primary-dark);
+}
+
+.project-link:hover {
+  text-decoration: underline;
+}
+
+.project-private {
+  color: var(--text-secondary);
 }
 
 @media (max-width: 768px) {

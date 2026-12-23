@@ -1,32 +1,27 @@
 import { useState } from 'react'
 import Card from '../components/Card'
 import FloatingButton from '../components/FloatingButton'
-import { FaEnvelope, FaPhone, FaLinkedin, FaMapMarkerAlt, FaPaperPlane } from 'react-icons/fa'
+import { FaEnvelope, FaLinkedin, FaMapMarkerAlt, FaPaperPlane } from 'react-icons/fa'
+import { EMAIL, LINKEDIN_URL, LOCATION } from '../data/profile'
 import './Contact.css'
 
 const contactInfo = [
   {
     icon: <FaEnvelope />,
     label: 'Email',
-    value: 'deepaksaimadishetty7@gmail.com',
-    href: 'mailto:deepaksaimadishetty7@gmail.com',
-  },
-  {
-    icon: <FaPhone />,
-    label: 'Phone',
-    value: '(929) 595-1696',
-    href: 'tel:+19295951696',
+    value: EMAIL,
+    href: `mailto:${EMAIL}`,
   },
   {
     icon: <FaLinkedin />,
     label: 'LinkedIn',
     value: 'linkedin.com/in/deepaksaimadishetty',
-    href: 'https://www.linkedin.com/in/deepaksaimadishetty',
+    href: LINKEDIN_URL,
   },
   {
     icon: <FaMapMarkerAlt />,
     label: 'Location',
-    value: 'Scottsdale, AZ',
+    value: LOCATION,
     href: null,
   },
 ]
@@ -40,8 +35,13 @@ function Contact() {
 
   const handleSubmit = (e) => {
     e.preventDefault()
-    const mailtoLink = `mailto:deepaksaimadishetty7@gmail.com?subject=Message from ${formData.name}&body=${encodeURIComponent(formData.message)}%0A%0AFrom: ${formData.name} (${formData.email})`
-    window.location.href = mailtoLink
+    const subject = encodeURIComponent(`Message from ${formData.name}`)
+    const body = encodeURIComponent(
+      `${formData.message}
+
+From: ${formData.name} (${formData.email})`
+    )
+    window.location.href = `mailto:${EMAIL}?subject=${subject}&body=${body}`
   }
 
   return (
@@ -82,6 +82,10 @@ function Contact() {
 
         <Card className="contact-form-card" delay={0.2}>
           <h3 className="contact-form-title">Send a Message</h3>
+          <p className="contact-form-note">
+            This opens a draft in your email app, ready for you to send. No email app? Write to{' '}
+            <a href={`mailto:${EMAIL}`}>{EMAIL}</a>.
+          </p>
           <form onSubmit={handleSubmit} className="contact-form">
             <div className="form-group">
               <label htmlFor="name">Name</label>
@@ -119,8 +123,8 @@ function Contact() {
                 required
               />
             </div>
-            <FloatingButton onClick={() => {}} className="contact-submit">
-              <FaPaperPlane /> Send Message
+            <FloatingButton className="contact-submit">
+              <FaPaperPlane /> Open Email Draft
             </FloatingButton>
           </form>
         </Card>

@@ -14,10 +14,10 @@ Make every portfolio section real, current and consistent with Deepak's resume: 
 ## Implementation Decisions
 
 ### Projects
-- **D-01:** Show 5 projects: deep-dive (large featured card), Azure Data Lakehouse, notion-productivity-template, this website with its AI assistant, and Event Survey Automation.
+- **D-01:** Show 6 projects: deep-dive and Exception Reporting (large featured cards), Azure Data Lakehouse, notion-productivity-template, this website with its AI assistant, and Event Survey Automation.
 - **D-02:** Remove the Personalized Healthcare Intervention and Access Management Platform projects.
 - **D-03:** Employer projects show a small "Professional work, code is private" note instead of a GitHub link. This relaxes CONT-05 for those cards.
-- **D-04:** Order: deep-dive, Azure Lakehouse, projects with public code, then Event Survey Automation.
+- **D-04:** Order: deep-dive, Exception Reporting, Azure Lakehouse, projects with public code, then Event Survey Automation.
 
 ### deep-dive featured card
 - **D-17:** A large card at the top of Projects, with no separate page. It shows results and a "how it works" diagram.
@@ -27,6 +27,9 @@ Make every portfolio section real, current and consistent with Deepak's resume: 
 - **D-21:** Origin story: as the solo data analyst in a fast-paced company, he was also covering data engineering and product management, and requests outgrew his time. He wanted to build with AI rather than only use it, automate writing and optimizing SQL, and change how analysts work day to day.
 - **D-22:** Hardest part: making it learn. It weights successful paths, and refines them so that copies of the same path don't pile up and overload its memory with duplicates.
 - **D-23:** Safety: hooks block irreversible actions, a human approves high-risk ones, and each person's access is also restricted at the tool level. The card doesn't need a separate safeguards section.
+
+### Exception Reporting featured card
+- **D-26:** Built end to end by Deepak: gather exception types with product managers, develop detection logic, model the domains in a snowflake schema, store all exceptions in a single warehouse fact table, and monitor in Power BI. Name no internal source systems.
 
 ### Contact
 - **D-05:** Remove the phone number from the whole site (Contact page and Footer).

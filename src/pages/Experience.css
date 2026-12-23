@@ -16,7 +16,7 @@
   border-radius: 2px;
 }
 
-.timeline-card {
+.timeline-item {
   margin-left: 56px;
   position: relative;
 }
@@ -99,12 +99,38 @@
   background: var(--secondary);
 }
 
+.timeline-toggle {
+  margin-top: 16px;
+  padding: 8px 18px;
+  border: 1px solid var(--primary-dark);
+  border-radius: var(--radius-xl);
+  background: transparent;
+  color: var(--primary-dark);
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.timeline-toggle:hover {
+  background: var(--bg-section-alt);
+}
+
+.experience-resume {
+  display: flex;
+  justify-content: center;
+}
+
+.experience-resume:not(:empty) {
+  margin-bottom: 40px;
+}
+
 @media (max-width: 768px) {
   .timeline::before {
     left: 12px;
   }
 
-  .timeline-card {
+  .timeline-item {
     margin-left: 40px;
   }
 

@@ -62,6 +62,7 @@ a.contact-info-link:hover {
   font-weight: 500;
   color: var(--text-primary);
   font-size: 0.95rem;
+  overflow-wrap: anywhere;
 }
 
 .contact-form-card {
@@ -71,7 +72,19 @@ a.contact-info-link:hover {
 
 .contact-form-title {
   font-size: 1.4rem;
+  margin-bottom: 8px;
+}
+
+.contact-form-note {
   margin-bottom: 24px;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.contact-form-note a {
+  color: var(--primary-dark);
+  font-weight: 600;
+  overflow-wrap: anywhere;
 }
 
 .contact-form {

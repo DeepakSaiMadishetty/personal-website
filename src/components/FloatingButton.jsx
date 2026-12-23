@@ -1,16 +1,28 @@
 import { motion } from 'framer-motion'
+import { Link } from 'react-router-dom'
 import './FloatingButton.css'
 
-function FloatingButton({ children, href, onClick, className = '' }) {
-  const Component = href ? motion.a : motion.button
+const MotionLink = motion.create(Link)
+
+// Renders a router link (`to`), a file or external link (`href`), or a button.
+function FloatingButton({ children, to, href, download, onClick, className = '' }) {
+  let Component = motion.button
+  let linkProps = {}
+
+  if (to) {
+    Component = MotionLink
+    linkProps = { to }
+  } else if (href) {
+    Component = motion.a
+    linkProps = download
+      ? { href, download }
+      : { href, target: '_blank', rel: 'noopener noreferrer' }
+  }
 
   return (
     <Component
       className={`floating-btn ${className}`}
-      href={href}
       onClick={onClick}
-      target={href ? '_blank' : undefined}
-      rel={href ? 'noopener noreferrer' : undefined}
       whileHover={{ scale: 1.05, y: -3 }}
       whileTap={{ scale: 0.95 }}
       animate={{
@@ -23,6 +35,7 @@ function FloatingButton({ children, href, onClick, className = '' }) {
           ease: 'easeInOut',
         },
       }}
+      {...linkProps}
     >
       {children}
     </Component>

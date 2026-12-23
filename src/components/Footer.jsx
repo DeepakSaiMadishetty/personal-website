@@ -1,4 +1,5 @@
-import { FaLinkedin, FaEnvelope, FaPhone } from 'react-icons/fa'
+import { FaLinkedin, FaEnvelope, FaGithub } from 'react-icons/fa'
+import { EMAIL, GITHUB_URL, LINKEDIN_URL } from '../data/profile'
 import './Footer.css'
 
 function Footer() {
@@ -7,14 +8,14 @@ function Footer() {
       <div className="footer-inner">
         <p className="footer-name">Deepak Sai Madishetty</p>
         <div className="footer-links">
-          <a href="https://www.linkedin.com/in/deepaksaimadishetty" target="_blank" rel="noopener noreferrer">
+          <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">
             <FaLinkedin /> LinkedIn
           </a>
-          <a href="mailto:deepaksaimadishetty7@gmail.com">
+          <a href={`mailto:${EMAIL}`}>
             <FaEnvelope /> Email
           </a>
-          <a href="tel:+19295951696">
-            <FaPhone /> Phone
+          <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer">
+            <FaGithub /> GitHub
           </a>
         </div>
         <p className="footer-copy">&copy; {new Date().getFullYear()} Deepak Sai Madishetty. All rights reserved.</p>
